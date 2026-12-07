@@ -1,120 +1,197 @@
-# Data Structures and Algorithms Lab (`CSE01202`)
+::: {align="center"}
+# Data Structures & Algorithms
 
-**Author:** Parashar Ashutosh Bam | **Roll No:** 22003 | **Class:** S.Y. B.Tech. (Batch A1)  
-**Department of Computer Engineering**, PES's Modern College of Engineering, Pune *(2024 Pattern — Affiliated to SPPU)*
+### A collection of DSA laboratory assignments and mini-projects in Python and C++
 
-A complete repository of laboratory assignments and mini-projects for **Data Structures and Algorithms (`CSE01202`)**, implemented in **Python** and **C++**. Each program demonstrates core algorithmic design, memory management, and asymptotic time/space complexity analysis.
+**Second Year · Computer Engineering · Semester I**
 
----
+[![Language](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)](https://www.python.org/)
+[![Language](https://img.shields.io/badge/C++-17-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![Course](https://img.shields.io/badge/Subject-Data%20Structures%20%26%20Algorithms-6C63FF)](#)
+[![Status](https://img.shields.io/badge/Status-Academic%20Work-informational)](#)
 
-## 📂 Repository Structure
+*Understanding how data is organised, processed, searched, and managed
+--- one implementation at a time.*
+:::About This Repository
+This repository contains my Data Structures and Algorithms (DSA)
+laboratory work from the first semester of my second year in Computer
+Engineering.
 
-```text
-├── Assignments/
-│   ├── Assignment-01A-Insertion-Sort/
-│   │   └── student_database_insertion_sort.py
-│   ├── Assignment-01B-Quick-and-Merge-Sort/
-│   │   └── employee_database_sorting.py
-│   ├── Assignment-02-Linear-and-Binary-Search/
-│   │   └── smart_library_search.py
-│   ├── Assignment-03-Hashing-Collision-Resolution/
-│   │   └── employee_hash_table.py
-│   ├── Assignment-04-Singly-Linked-List/
-│   │   └── student_records_sll.cpp
-│   ├── Assignment-05-Doubly-Linked-List/
-│   │   └── doubly_linked_list_ops.cpp
-│   ├── Assignment-06-Circular-Linked-List/
-│   │   └── music_playlist_cll.cpp
-│   ├── Assignment-07-Linked-List-Stack/
-│   │   └── infix_to_postfix_eval.cpp
-│   ├── Assignment-08-Linked-List-Queue/
-│   │   └── ticket_booking_fifo_queue.cpp
-│   └── Assignment-09-Binary-Search-Tree/
-│       └── dictionary_bst.cpp
-└── Mini-Projects/
-    ├── 01-PES-Campus-Navigation-System/
-    ├── 02-Student-Record-and-Support-Portal/
-    └── 03-BST-Library-Catalog-System/
-```
+It brings together practical implementations of fundamental algorithms
+and data structures using Python and C++. The assignments focus on
+understanding how each concept works, implementing its core operations,
+and observing how different approaches solve computational problems.
 
----
+Alongside the laboratory assignments, the repository includes
+mini-projects that apply DSA concepts to scenarios such as campus
+navigation, student record management, and library cataloguing.
+What You'll Find Here
+  Area                                Concepts
+  Sorting                             Insertion Sort, Quick Sort, Merge
+Sort
 
-## 🧪 Laboratory Assignments
+  Searching                           Linear Search, Binary Search
 
-| # | Problem Statement & Implementation | Data Structure / Algorithm | Language |
-| :-: | :--- | :--- | :---: |
-| **1A** | **Student Database Sorter:** Sorts ≥10 SY student records by Roll No (ascending), Name (alphabetical), and SGPA (descending) to identify the top 5 toppers. | Insertion Sort | Python |
-| **1B** | **Employee Database Sorter:** Sorts ≥10 employee records by `EMP-ID` (ascending) and `EMP-NAME` (alphabetical) with divide-and-conquer partitioning. | Quick Sort & Merge Sort | Python |
-| **2** | **Smart Library Management System:** Locates books in an unsorted database by comparing sequential scanning against sorted binary partitioning. | Linear Search & Binary Search | Python |
-| **3** | **Employee Hash Table Benchmark:** Stores employee `(ID, Name)` pairs and benchmarks insertion and lookup speeds under collisions. | Hashing (Linear Probing & Chaining) | Python |
-| **4** | **Student Record Manager:** Menu-driven CRUD system supporting insertion, deletion, search by roll number, and traversal. | Singly Linked List | C++ |
-| **5** | **Bidirectional List Manager:** Menu-driven list supporting insertion, deletion, positional search, and forward/backward traversal. | Doubly Linked List | C++ |
-| **6** | **Music Playlist Manager:** Dynamic loop-based media queue supporting song insertion, deletion, display, and multi-loop playback. | Circular Linked List | C++ |
-| **7** | **Expression Converter & Evaluator:** Converts multi-digit infix expressions (including `^` right-associativity) to postfix and evaluates the result. | Generic Stack (Linked List) | C++ |
-| **8** | **FIFO Ticket Booking System:** Simulates customer arrivals (`Enqueue`), service (`Dequeue`), and waiting queue visualization. | Queue (Linked List) | C++ |
-| **9** | **BST Dictionary:** Supports keyword insertion, deletion, meaning updates, ascending/descending traversal, and worst-case comparison analysis (tree height). | Binary Search Tree (BST) | C++ |
+  Hashing                             Hash Functions, Linear Probing,
+Separate Chaining
 
----
+  Linked Lists                        Singly, Doubly, Circular
 
-## 🚀 Mini-Projects
+  Stack & Queue                       Stack operations, expression
+conversion/evaluation, FIFO queue
 
-### 1. PES Modern College Campus Navigation System
-* **Objective:** Models the PES Modern College campus as a weighted graph where landmarks (classrooms, labs, library, canteen, parking) are vertices and pathways are weighted edges (distance/time).
-* **Core Concepts & Features:**
-  * **Graphs (Adjacency List / Matrix):** Stores campus topology and edge weights.
-  * **Dijkstra's Algorithm:** Computes and displays the shortest route between any two selected landmarks.
-  * **BFS / DFS:** Verifies graph connectivity across campus zones.
-  * **Hashing:** Maps landmark names to graph vertex keys for $O(1)$ lookup.
-  * **Searching & Sorting:** Powers a user-friendly landmark search and sorted route display.
+  Trees                               Binary Search Tree (BST), traversal
+and operations
+Graphs                              Adjacency List, Adjacency Matrix,
+DFS and graph-based applications
+Repository Structure
+The source files are currently maintained in the repository root:
+Data-Structures-and-Algorithms/
+│
+├── Assignment 1A.py
+├── Assignment 1B.py
+├── Assignment 2.py
+├── Assignment 3.py
+│
+├── Assignment 4.cpp
+├── Assignment 5.cpp
+├── Assignment 6.cpp
+├── Assignment 7.cpp
+├── Assignment 8.cpp
+├── Assignment 9.cpp
+├── Assignment 10.cpp
+├── Assignment 11.cpp
+│
+├── Miniproject 1.cpp
+├── Miniproject 2.cpp
+├── Miniproject 3.cpp
+│
+└── README.md
+Laboratory Assignments
+   Assignment      Topic /            Key Concept            Language
+                   Application                         
 
-### 2. Student Record & Support Ticket Management System
-* **Objective:** Combines dynamic student record management with a FIFO customer support workflow.
-* **Core Concepts & Features:**
-  * **Singly / Doubly Linked List:** Stores student records (`Roll No`, `Name`, `Marks`, `Course`) with dynamic insertion, deletion, and search by roll number.
-  * **Linear / Circular Queue:** Manages incoming student support queries in arrival order.
-  * **Sorting Algorithms (Insertion / Merge / Quick Sort):** Organizes student records dynamically by marks or alphabetical name.
+       1A          Student database   Insertion Sort          Python
+                   sorting by roll                     
+                   number, name, and                   
+                   SGPA                                
 
-### 3. BST-Based Library Catalog System
-* **Objective:** Efficiently indexes, manages, and retrieves library book records using hierarchical key ordering.
-* **Core Concepts & Features:**
-  * **Binary Search Tree (BST):** Represents each book (`Book ID`, `Title`, `Author`, `ISBN`) as a tree node for logarithmic average-case search and insertion.
-  * **Core Operations:** Add new books, remove outdated records, search by key (`Book ID` / `Title`), display the catalog in sorted order via **Inorder Traversal**, and count total books in the system.
+       1B          Employee records   Quick Sort,             Python
+                   sorted by employee Merge Sort       
+                   ID and name                         
 
----
+       2           Library book       Linear Search,          Python
+                   lookup using       Binary Search    
+                   sequential and                      
+                   sorted search                       
 
-## 🛠️ How to Run Locally
+       3           Employee hash      Linear Probing,         Python
+                   table with         Chaining         
+                   collision handling                  
+                   and timing                          
+                   comparison                          
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-   cd <repo-name>
-   ```
+       4           Student record     Singly Linked            C++
+                   operations         List             
 
-2. **Run Python Assignments (Assignments 1A – 3):**
-   ```bash
-   python3 Assignments/Assignment-01A-Insertion-Sort/student_database_insertion_sort.py
-   ```
+       5           Bidirectional list Doubly Linked            C++
+                   operations         List             
 
-3. **Compile & Run C++ Assignments (Assignments 4 – 9):**
-   ```bash
-   g++ -std=c++17 -O2 Assignments/Assignment-07-Linked-List-Stack/infix_to_postfix_eval.cpp -o stack_eval
-   ./stack_eval
-   ```
+       6           Music playlist     Circular Linked          C++
+                   operations         List             
 
----
+       7           Infix-to-postfix   Stack using              C++
+                   conversion and     Linked List      
+                   expression                          
+                   evaluation                          
 
-## 🎯 Course Outcomes & Syllabus Alignment
+       8           Ticket booking /   Queue using              C++
+                   customer service   Linked List      
+                   flow                                
 
-This lab work maps directly to the six course outcomes of **`CSE01202`**:
-* **CO202.1:** Searching & Sorting Algorithms *(Unit I — Assignments 1A, 1B, 2)*
-* **CO202.2:** Linked Lists & Dynamic Memory *(Unit II — Assignments 4, 5, 6; Mini-Project 2)*
-* **CO202.3:** Stacks & Queues *(Unit III — Assignments 7, 8; Mini-Project 2)*
-* **CO202.4:** Non-Linear Data Structures: Trees *(Unit IV — Assignment 9; Mini-Project 3)*
-* **CO202.5:** Non-Linear Data Structures: Graphs *(Unit V — Mini-Project 1)*
-* **CO202.6:** Hashing & File Structures *(Unit VI — Assignment 3; Mini-Project 1)*
+       9           Dictionary         Binary Search            C++
+                   operations         Tree             
 
----
+       10          Campus graph       Graph                    C++
+                   represented using  Representation   
+                   adjacency list and                  
+                   matrix                              
 
-## 📝 Academic Integrity
+       11          Campus location    Depth-First              C++
+                   traversal          Search (DFS)     
 
-This repository is maintained as an academic portfolio for Second Year B.Tech Computer Engineering (`2024 Pattern`) at PES's Modern College of Engineering, Pune. Please use these implementations solely as a learning reference.
+The assignment descriptions above summarise the problem statements and
+concepts represented by the source files.
+
+Mini-Projects
+The repository also includes three mini-projects that connect DSA
+concepts with practical use cases.
+1. Campus Navigation System
+A graph-based representation of a college campus. Campus locations can
+be modelled as vertices and the paths between them as edges. This
+project explores how graph representations and traversal or path-finding
+techniques can support navigation.
+2. Student Record and Support Management
+A student-focused management application that brings together record
+handling and support-request workflows. It demonstrates how linked
+lists, queues, and sorting techniques can be used to organise and
+process information.
+3. BST-Based Library Catalog System
+A library catalogue built around a Binary Search Tree. The project
+explores organised storage, searching, insertion, deletion, and
+traversal of book records.
+Getting Started
+Prerequisites
+Install the tools required for the language you want to run:
+- Python 3 --- Download
+  Python
+- C++ compiler supporting C++17 --- for example, GCC/G++ or MinGW
+- A code editor or IDE such as VS Code (optional)
+Clone the Repository
+git clone https://github.com/Parashar1712/Data-Structures-and-Algorithms.git
+cd Data-Structures-and-Algorithms
+Run a Python Program
+Run a Python file directly from the repository directory:
+python "Assignment 1A.py"
+On systems where Python 3 uses the python3 command:
+python3 "Assignment 1A.py"
+Compile and Run a C++ Program
+Compile a C++ file with a C++17-compatible compiler:
+g++ -std=c++17 "Assignment 4.cpp" -o assignment
+Run it:
+./assignment
+On Windows:
+assignment.exe
+Replace the source filename with the assignment or mini-project you want
+to execute. Keep the quotation marks around filenames containing spaces.
+Learning Goals
+Through these implementations, I aim to:
+- Build a clear understanding of core data structures and algorithms.
+- Practise translating problem statements into working programs.
+- Understand how data organisation affects operations such as
+  insertion, deletion, searching, and traversal.
+- Compare algorithmic approaches and their time/space complexity.
+- Strengthen problem-solving and programming fundamentals in Python
+  and C++.
+- Apply classroom concepts to small, practical projects.
+Academic Context
+Course: Data Structures and Algorithms
+Programme: Second Year B.Tech --- Computer Engineering
+Institution: PES's Modern College of Engineering, Pune
+Curriculum: 2024 Pattern · Affiliated to Savitribai Phule Pune
+University (SPPU)
+Repository Usage
+This repository is maintained as part of my academic learning and
+practical coursework. You are welcome to explore the implementations for
+educational purposes. If you use any part of the code, please understand
+the logic and adapt it to your own requirements rather than submitting
+it as your own work.
+Connect
+Parashar Ashutosh Bam
+- GitHub: @Parashar1712
+- Repository:
+  Data-Structures-and-Algorithms
+::: {align="center"}
+**Learning the fundamentals. Building the logic. Strengthening the
+foundations.**
+:::
